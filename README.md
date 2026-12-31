@@ -40,10 +40,10 @@ These are part of GameFin:
   [commit b3ba834](https://github.com/libretro/swanstation/tree/b3ba8349cb284da25ee05404818bfc533711fa47).
 - Keeping games in step: [GGRS](https://github.com/gschup/ggrs) by Georg
   Schuppe (MIT or Apache 2.0), with fixes
-- The chest and the doubloons: Skoll and Delapouite, from [game-icons.net](https://game-icons.net)
+- The chest, the doubloons and what the SoulShop sells: Skoll, Delapouite and Lorc, from [game-icons.net](https://game-icons.net)
   (CC BY 3.0)
 - Menu sounds, fish and plants: [Kenney](https://www.kenney.nl) (CC0)
-- Music: isaiah658, and Thimras and Paul Wortmann in the SoulShop, from [OpenGameArt](https://opengameart.org) (CC0)
+- Music: isaiah658, and Zane Little Music and Paul Wortmann in the SoulShop, from [OpenGameArt](https://opengameart.org) (CC0)
 - Photos of the consoles: Evan Amos, mostly in the public domain, and four under CC BY-SA 3.0.
   `LICENSES/pictures-and-sounds.md` lists them all.
 - The handheld screen: after "Authentic GBC" by fishku, with colors by hunterk and

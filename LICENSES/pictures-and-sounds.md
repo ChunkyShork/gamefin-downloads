@@ -12,7 +12,7 @@ None of them were made for GameFin. Their authors allow everyone to use and chan
 | `music/1` | [Underwater Ambient Pad](https://opengameart.org/content/underwater-ambient-pad) by isaiah658 | CC0 |
 | `music/2` | [Ambient Relaxing Loop](https://opengameart.org/content/ambient-relaxing-loop) by isaiah658 | CC0 |
 | `music/3` | [Heavenly Loop](https://opengameart.org/content/heavenly-loop) by isaiah658 | CC0 |
-| `music/shop` | [A sailor's chant](https://opengameart.org/content/a-sailors-chant) by Thimras | CC0 |
+| `music/shop` | [Synesthesia](https://opengameart.org/content/synesthesia) by Zane Little Music, slower, deeper, with an echo, and made to start over on the beat | CC0 |
 | `music/ghosts` | [Dark Cavern Ambient](https://opengameart.org/content/dark-cavern-ambient) by Paul Wortmann, the second one, quieter and with a seam that can't be heard | CC0 |
 
 The music is as loud everywhere, and smaller than the original.
@@ -27,6 +27,15 @@ Fish, plants and bubbles are from the "Fish Pack" by [Kenney](https://www.kenney
 | ----- | ---- | ------- |
 | `soulshop/chest` | "open-treasure-chest" by Skoll, from [game-icons.net](https://game-icons.net), with colors added | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | `soulshop/doubloon` | "token" by Delapouite, from [game-icons.net](https://game-icons.net), with colors added | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+
+What the shop sells is in `cosmetics/`. All of it is from [game-icons.net](https://game-icons.net)
+under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), and `tools/make_cosmetics.py` added
+the colors and the edges. It also says which icon each file is made from.
+
+| Files | By |
+| ----- | -- |
+| `creature_jellyfish`, `creature_octopus`, `seabed_anchor` | Lorc |
+| all others | Delapouite |
 
 The soul in `soulshop/soul_float` and `soul_dance` is the one exception to the first line: it was
 drawn for GameFin by its author. Each picture in these files is 32 by 32, next to the others.
