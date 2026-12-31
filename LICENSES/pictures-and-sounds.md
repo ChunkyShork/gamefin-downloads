@@ -12,6 +12,8 @@ None of them were made for GameFin. Their authors allow everyone to use and chan
 | `music/1` | [Underwater Ambient Pad](https://opengameart.org/content/underwater-ambient-pad) by isaiah658 | CC0 |
 | `music/2` | [Ambient Relaxing Loop](https://opengameart.org/content/ambient-relaxing-loop) by isaiah658 | CC0 |
 | `music/3` | [Heavenly Loop](https://opengameart.org/content/heavenly-loop) by isaiah658 | CC0 |
+| `music/shop` | [A sailor's chant](https://opengameart.org/content/a-sailors-chant) by Thimras | CC0 |
+| `music/ghosts` | [Dark Cavern Ambient](https://opengameart.org/content/dark-cavern-ambient) by Paul Wortmann, the second one, quieter and with a seam that can't be heard | CC0 |
 
 The music is as loud everywhere, and smaller than the original.
 

@@ -43,7 +43,7 @@ These are part of GameFin:
 - The chest and the doubloons: Skoll and Delapouite, from [game-icons.net](https://game-icons.net)
   (CC BY 3.0)
 - Menu sounds, fish and plants: [Kenney](https://www.kenney.nl) (CC0)
-- Music: isaiah658, from [OpenGameArt](https://opengameart.org) (CC0)
+- Music: isaiah658, and Thimras and Paul Wortmann in the SoulShop, from [OpenGameArt](https://opengameart.org) (CC0)
 - Photos of the consoles: Evan Amos, mostly in the public domain, and four under CC BY-SA 3.0.
   `LICENSES/pictures-and-sounds.md` lists them all.
 - The handheld screen: after "Authentic GBC" by fishku, with colors by hunterk and
