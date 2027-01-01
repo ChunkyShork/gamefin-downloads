@@ -37,7 +37,8 @@ Fish, plants and bubbles are from the "Fish Pack" by [Kenney](https://www.kenney
 | `soulshop/chest` | "open-treasure-chest" by Skoll, from [game-icons.net](https://game-icons.net), with colors added | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | `soulshop/doubloon` | "token" by Delapouite, from [game-icons.net](https://game-icons.net), with colors added | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
-What the shop sells is in `cosmetics/`. All of it is from [game-icons.net](https://game-icons.net)
+What the shop sells is in `cosmetics/`. The companions, the backgrounds, `creature_narwhal` and
+`seabed_pumpkin` were drawn for GameFin. All the others are from [game-icons.net](https://game-icons.net)
 under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), and `tools/make_cosmetics.py` added
 the colors and the edges. It also says which icon each file is made from.
 

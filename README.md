@@ -3,7 +3,7 @@
 GameFin is a simple all-in-one console player for Linux and Windows. This project only has the finished
 files. GameFin gets its updates from here, too.
 
-**[Get the newest version](https://github.com/ChunkyShork/gamefin-downloads/releases/latest)**
+**[Get the latest version](https://github.com/ChunkyShork/gamefin-downloads/releases/latest)**
 
 - **Linux:** download the `.AppImage`, allow it to run (`chmod +x`, or "Is executable" in its properties), and
   start it.
@@ -25,12 +25,18 @@ under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) as well:
   authors, CC BY-SA 4.0. "About this game" names the article.
 - [FinalBurn Neo's](https://github.com/finalburnneo/FBNeo) list of arcade games
 
+These aren't part of GameFin, which downloads them when they're needed:
+
+- For replays, [OpenH264](http://www.openh264.org) from Cisco. OpenH264 Video Codec provided by Cisco Systems, Inc.
+- Lists of cheats, for those who want them: [libretro's](https://github.com/libretro/libretro-database), CC BY-SA 4.0
+
 These are part of GameFin:
 
 - The TV signal: adapted from
   [Cathode Retro](https://github.com/DeadlyRedCube/Cathode-Retro) by DeadlyRedCube
 - Smooth shapes: adapted from xBR-lv2 by Hyllian
-- The letters: [M PLUS 1p](https://fonts.google.com/specimen/M+PLUS+1p), and the icons:
+- The letters: [M PLUS 1p](https://fonts.google.com/specimen/M+PLUS+1p), and for the SoulShop's name
+  [Jolly Lodger](https://fonts.google.com/specimen/Jolly+Lodger) by Font Diner. The icons:
   [Phosphor](https://phosphoricons.com) and
   [Noto Emoji](https://fonts.google.com/noto/specimen/Noto+Emoji) (SIL Open Font License 1.1, see `LICENSES/fonts.txt`; Phosphor: MIT)
 - Achievements: [rcheevos](https://github.com/RetroAchievements/rcheevos) by

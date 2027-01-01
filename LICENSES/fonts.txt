@@ -2,6 +2,9 @@ Copyright 2016 The M+ Project Authors.
 
 bold.ttf and extrabold.ttf are M PLUS 1p, with fewer letters.
 
+shop.ttf is Jolly Lodger, unchanged:
+Copyright (c) 2012, Font Diner (www.fontdiner.com), with Reserved Font Name "Jolly Lodger".
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
