@@ -9,13 +9,22 @@ None of them were made for GameFin. Their authors allow everyone to use and chan
 | `sounds/move`, `bump`, `select`, `back`, `favorite`, `error` | "Interface Sounds" by [Kenney](https://www.kenney.nl) | CC0 |
 | `sounds/launch`, `suspend`, `goodbye`, `logo` | "Interface Sounds" by [Kenney](https://www.kenney.nl), made softer | CC0 |
 | `sounds/clack-1` to `3`, `tick`, `thud`, `slide` | "Casino Audio" by [Kenney](https://www.kenney.nl), cut to the moment when something lands | CC0 |
+| `sounds/friend`, `invite`, `emote`, `saved`, `bite` | "Interface Sounds" by [Kenney](https://www.kenney.nl) | CC0 |
+| `sounds/map`, `trophy` | "Music Jingles" by [Kenney](https://www.kenney.nl) | CC0 |
+| `sounds/catch`, `profile` | "Digital Audio" by [Kenney](https://www.kenney.nl) | CC0 |
+| `sounds/finished` | "RPG Audio" by [Kenney](https://www.kenney.nl) | CC0 |
+| `sounds/bought` | A latch from "RPG Audio" by [Kenney](https://www.kenney.nl), and then [Correct Bell](https://opengameart.org/content/correct-bell) by Fupi | CC0 |
 | `music/1` | [Underwater Ambient Pad](https://opengameart.org/content/underwater-ambient-pad) by isaiah658 | CC0 |
 | `music/2` | [Ambient Relaxing Loop](https://opengameart.org/content/ambient-relaxing-loop) by isaiah658 | CC0 |
 | `music/3` | [Heavenly Loop](https://opengameart.org/content/heavenly-loop) by isaiah658 | CC0 |
 | `music/shop` | [Synesthesia](https://opengameart.org/content/synesthesia) by Zane Little Music, slower, deeper, with an echo, and made to start over on the beat | CC0 |
 | `music/ghosts` | [Dark Cavern Ambient](https://opengameart.org/content/dark-cavern-ambient) by Paul Wortmann, the second one, quieter and with a seam that can't be heard | CC0 |
+| `music/surface` | [Blue Moon Beach](https://opengameart.org/content/blue-moon-beach) by Tsorthan Grove, without its end, which goes over into its beginning | CC0 |
+| `music/fishing` | [Gone Fishin'](https://opengameart.org/content/gone-fishin) by Memoraphile at You're Perfect Studio | CC0 |
+| `music/rooms` | [Chill Lofi Inspired](https://opengameart.org/content/chill-lofi-inspired-loop-edit) by omfgdude, made to go around by qubodup | CC0 |
 
-The music is as loud everywhere, and smaller than the original.
+The music is as loud everywhere, and smaller than the original. The sound of doubloons and of a TV that's turned
+off are made by GameFin itself.
 
 ## The sea
 
@@ -63,3 +72,4 @@ WonderSwan-Color-Blue-Left (all `.png`)
 friends, by Connor McLaughlin and its other authors, under the
 [GPL 3](https://www.gnu.org/licenses/gpl-3.0.html). It's unchanged. `packaging/build-swanstation.sh`
 says which version it is, and makes the same files from its source.
+Since 0.13.0, its source is next to every version, as `swanstation-b3ba834-source.tar.xz`.
